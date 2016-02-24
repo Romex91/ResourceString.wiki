@@ -1,4 +1,4 @@
-# Resource string library
+# ResourceString library
 This header-only library provides simple solution for string literals internationalization in c++.
 I started the library when developing a client-server application with requrement to run multiple clients with different languages. The server sources contained bunch of string literals. I had to somehow send the literals to clients using boost asio and translate them to appropriate languages on the client side.
 
