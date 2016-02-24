@@ -11,7 +11,7 @@ So I needed a solution with the next features:
 Here is the comprehensive usage example:
 https://github.com/Romex91/ResourceString/blob/master/ResourceString/Sample.cpp
 
-# Brief instructions:
+## Brief instructions:
 * use _rstrw() macro for all the literals to be translated
 * preprocessor would print all the literals to the compiler output. You should pass the build log to _rstrw_t::resource().addStringsFromCompilerOutput() and save the resource to an xml file using boost serailization.
 * after the string resource is created you should translate it to languages you want creating separate xmls. Write your translations to nodes <second>. Nodes <first> shouldn't be changed
